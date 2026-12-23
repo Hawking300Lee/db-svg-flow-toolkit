@@ -1,7 +1,7 @@
 # GitHub 发布前检查（v0.4.0）
 
 > 检查日期：2026-12-23
-> 状态：本地检查已完成；**尚未 git init、提交、打标签、推送或创建公开仓库**，等待维护者最终检查。
+> 状态：本地检查完成；已发布到 GitHub 公开仓库 `Hawking300Lee/db-svg-flow-toolkit`（`main` 分支，标签 `v0.4.0`）。
 
 ## 1. 元数据与许可
 
@@ -55,12 +55,12 @@
 | 大文件/生成物 | 通过 | 无二进制大文件；发布前清理 `__pycache__`、`*.pyc`。 |
 | `.gitignore` | 通过 | 覆盖 `__pycache__/`、`*.py[cod]`、`.pytest_cache/`、虚拟环境、临时与备份文件。 |
 
-## 6. 发布前仍需人工决定（未执行）
+## 6. 发布记录
 
-- [ ] 最终审阅代码、文档与 CHANGELOG。
-- [ ] 执行 `git init`、首次提交与版本标签（如 `v0.4.0`）。
-- [ ] 确认仓库名、描述、可见性（公开）与默认分支。
-- [ ] 推送到远端并创建公开 GitHub 仓库。
+- [x] 最终审阅代码、文档与 CHANGELOG。
+- [x] 执行 `git init`、首次提交（`8e3f43f`）与版本标签 `v0.4.0`。
+- [x] 确认仓库名 `db-svg-flow-toolkit`、公开可见性与默认分支 `main`。
+- [x] 推送到远端并创建公开 GitHub 仓库：<https://github.com/Hawking300Lee/db-svg-flow-toolkit>。
 - [ ] 可选：补充 CI 工作流与发布说明。
 
 ## 7. 已知限制（已写入 README）
